@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Recorder Manager
+Comment=Grabador de pantalla y audio
+Exec=/media/alejandro/Datos/Desarrollos/Alejandro Martin/recorder-manager/run.sh
+Icon=camera-video
+Terminal=false
+Categories=AudioVideo;Recorder;
+StartupNotify=false
